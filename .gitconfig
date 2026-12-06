@@ -1,0 +1,6 @@
+[user]
+	name = Hila Lang
+	email = hila64-art@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
